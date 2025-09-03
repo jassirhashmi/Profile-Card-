@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card with Image Add/Update/Delete</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h2>Profile </h2>
+    <img id="preview" alt="Preview Image">
+    <p id="message">No image selected.</p>
+    <input type="file" id="fileInput" accept="image/*">
+    <div>
+      <button class="btn" onclick="document.getElementById('fileInput').click()">Add / Update Image</button>
+      <button id="deleteBtn" class="btn delete" onclick="deleteImage()">Delete Image</button>
+      <button id="nextBtn" class="btn next" onclick="goNext()">Next</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
